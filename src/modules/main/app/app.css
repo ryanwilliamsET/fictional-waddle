@@ -1,10 +1,14 @@
-main {
-    margin: 30px;
+.figma-page {
+    margin: 0;
+    min-height: 100vh;
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    justify-content: center;
+    background: var(--slds-g-color-surface-1, #f3f3f3);
 }
 
-h1 {
-    color: #1798c1;
+.figma-page__image {
+    width: 100%;
+    max-width: 1920px;
+    height: auto;
+    display: block;
 }
